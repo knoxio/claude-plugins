@@ -1,0 +1,8 @@
+{
+  "name": "oxidise",
+  "description": "Migrate ESLint + Prettier to oxlint + oxfmt in a repo or a specific package, fetching current oxc docs first and web-verifying any reported gaps",
+  "version": "1.0.0",
+  "author": {
+    "name": "knoxio"
+  }
+}

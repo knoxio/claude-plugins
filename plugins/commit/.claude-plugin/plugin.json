@@ -1,0 +1,8 @@
+{
+  "name": "commit",
+  "description": "Analyze working-tree changes, split them into logical atomic commits, and push to the remote",
+  "version": "1.0.0",
+  "author": {
+    "name": "knoxio"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "code",
+  "description": "Open a file or directory in VS Code so the user can read it in full or make a manual edit",
+  "version": "1.0.0",
+  "author": {
+    "name": "knoxio"
+  }
+}

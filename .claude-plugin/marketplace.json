@@ -1,0 +1,52 @@
+{
+  "name": "knoxio-claude-plugins",
+  "description": "Claude Code plugins by knoxio — agentic git flows, code review, and workflow automation",
+  "owner": {
+    "name": "knoxio",
+    "url": "https://github.com/knoxio"
+  },
+  "plugins": [
+    {
+      "name": "meeting-minutes",
+      "source": "./plugins/meeting-minutes",
+      "description": "Transcribe meeting recordings and generate detailed minutes with timestamps and PRD cross-references",
+      "version": "1.0.0"
+    },
+    {
+      "name": "pr-comments",
+      "source": "./plugins/pr-comments",
+      "description": "Review and address PR review comments (CodeRabbitAI, human reviewers, or all) with human-in-the-loop approval",
+      "version": "1.0.0"
+    },
+    {
+      "name": "code",
+      "source": "./plugins/code",
+      "description": "Open a file or directory in VS Code so the user can read it in full or make a manual edit",
+      "version": "1.0.0"
+    },
+    {
+      "name": "commit",
+      "source": "./plugins/commit",
+      "description": "Analyze working-tree changes, split them into logical atomic commits, and push to the remote",
+      "version": "1.0.0"
+    },
+    {
+      "name": "rebase",
+      "source": "./plugins/rebase",
+      "description": "Smart rebase onto the parent branch — handles squash-merged parents by rebasing onto the grandparent",
+      "version": "1.0.0"
+    },
+    {
+      "name": "pr",
+      "source": "./plugins/pr",
+      "description": "Commit working-tree changes as atomic commits, push, and open a GitHub pull request",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oxidise",
+      "source": "./plugins/oxidise",
+      "description": "Migrate ESLint + Prettier to oxlint + oxfmt, with up-to-date docs fetched at runtime and gap claims web-verified",
+      "version": "1.0.0"
+    }
+  ]
+}

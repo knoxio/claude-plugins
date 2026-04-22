@@ -1,0 +1,8 @@
+{
+  "name": "rebase",
+  "description": "Smart rebase onto the parent branch — handles squash-merged parents by rebasing onto the grandparent",
+  "version": "1.0.0",
+  "author": {
+    "name": "knoxio"
+  }
+}

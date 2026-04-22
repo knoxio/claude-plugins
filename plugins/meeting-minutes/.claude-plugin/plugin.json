@@ -1,0 +1,8 @@
+{
+  "name": "meeting-minutes",
+  "description": "Transcribe meeting recordings and generate detailed minutes with timestamps, cross-referenced against PRDs and user stories",
+  "version": "1.0.0",
+  "author": {
+    "name": "knoxio"
+  }
+}
